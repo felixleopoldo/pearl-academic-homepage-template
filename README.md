@@ -24,6 +24,7 @@ theme, and deploy on GitHub Pages.
      on whether your repo is a `username.github.io` root site or served
      under a subpath, so it works either way without editing)
    - `nav`, `social`, `news`, `reviewer_for`
+   - `google_analytics` (optional) — your GA4 measurement ID, e.g. `G-XXXXXXXXXX`
 4. Edit `index.md` with your own content. Publications, talks, software, bio
    positions, and education are all data-driven — add your entries to the
    files under `_data/` (plain YAML list items, no HTML required) and they'll
